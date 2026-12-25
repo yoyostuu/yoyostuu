@@ -27,12 +27,12 @@ I enjoy working where intelligent systems meet software engineering: building ap
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-## 🚀 Featured projects
+##  Featured projects
 
 *Click a project to open it.*
 
 <details open>
-<summary><h3>🏋️ FITZA — AI Fitness Coach</h3></summary>
+<summary><h3>FITZA — AI Fitness Coach</h3></summary>
 
 **Computer Vision · AI · Pose Estimation · Full-Stack Development**
 
@@ -53,7 +53,7 @@ An AI-powered fitness coaching platform that uses real-time computer vision to a
 </details>
 
 <details>
-<summary><h3>📜 AI Terms Checker</h3></summary>
+<summary><h3>AI Terms Checker</h3></summary>
 
 **Artificial Intelligence · NLP · Semantic Search · RAG**
 
@@ -94,7 +94,7 @@ A cryptocurrency investigation platform designed to detect suspicious transactio
 </details>
 
 <details>
-<summary><h3>💳 Credit Card Fraud Detection</h3></summary>
+<summary><h3>Credit Card Fraud Detection</h3></summary>
 
 **Machine Learning · Deep Learning · Financial Analytics**
 
@@ -133,7 +133,7 @@ Built an interactive analytics platform for exploring business data through dyna
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-## 🧠 Tech arsenal
+##  Tech arsenal
 
 <div align="center">
 
